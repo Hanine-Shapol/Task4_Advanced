@@ -1,0 +1,8 @@
+.container{
+    width: 100vw;
+    height: 100vh;
+    background: linear-gradient( to right ,#FEAF00 ,#F8D442);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}

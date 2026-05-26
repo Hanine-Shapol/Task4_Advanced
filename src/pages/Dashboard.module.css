@@ -1,0 +1,11 @@
+
+.layoutContainer {
+    display: flex;
+    height: 100vh;
+    width: 100%;
+}
+
+.contentWrapper {
+    flex: 1;
+    background-color: #fcfcfc;
+}

@@ -1,0 +1,84 @@
+
+.overlayBackGround {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.4);
+    backdrop-filter: blur(30px);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;              
+}
+
+.PopContainer {
+    width: 948px;
+    height: 321px;
+    background-color: #ffffff;
+    box-shadow: 2px 5px 10px 0px #0000001A;
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.message {
+    width: 628px;
+    height: 20px;
+    font-weight: 600;
+    font-size: 22px;
+    text-transform: uppercase;
+    color: #000000;
+    text-align: center;
+}
+
+.BTNs {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 180px;
+    margin-top: 40px;
+}
+
+.btn {
+    width: 200px;
+    height: 60px;
+    border-radius: 4px;
+    background-color: #FEAF00;
+    border: 1px solid #FEAF00;
+    color: #ffffff;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: 500;
+    transition: background-color 0.3s;
+}
+
+.btn:hover {
+    background-color: #e69d00;
+}
+@media (max-width: 992px) {
+    .PopContainer {
+        width: 90%;      
+        height: auto;
+        padding: 20px;
+    }
+    .message {
+        width: 100%;
+        height: auto;
+        font-size: 18px;
+        padding: 0 10px;
+    }
+
+    .BTNs {
+        gap: 20px;
+        flex-direction: column;
+        width: 50%;
+    }
+    .btn {
+        width: 100%;
+        height: 50px;
+    }
+}

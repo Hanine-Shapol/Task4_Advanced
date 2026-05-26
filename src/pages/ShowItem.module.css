@@ -1,0 +1,90 @@
+.loading {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 80vh;
+    font-size: 24px;
+    color: #feaf00;
+}
+.ItemContainer{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: start;
+    gap: 40px;
+        padding: 0 64px;
+    padding-top: 24px;
+}
+.BackBTN{
+width: 40px;
+height: 40px;
+gap: 10px;
+border-radius: 32px;
+border:none;
+background-color: transparent;
+margin-top: 16px;
+}
+.BackIcon{
+    font-size: 40px;
+}
+.ItemName{
+width: 528px;
+height: 73px;
+font-weight: 600;
+font-size: 60px;
+text-align: start;
+}
+.ItemImg{
+max-width: 500px;
+border-radius: 16px;
+padding-left:300px;
+}
+.div{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.ItemDetails{
+font-weight: 600;
+font-size: 40px;
+}
+.Itemspan{
+font-weight: 500;
+font-size: 20px;
+color: #8080808C;
+}
+.padding{
+font-weight: 600;
+font-size: 40px;
+padding-left:160px;
+}
+@media (max-width: 992px) {
+    .ItemContainer {
+        padding: 0 20px;
+        align-items: center;
+    }
+    .ItemName {
+        width: 100%;
+        font-size: 32px;
+        height: auto;
+        text-align: center;
+    }
+    .ItemImg {
+        width: 100%;
+        max-width: 300px;
+        padding-left: 0 !important;
+        margin: 0 auto;
+    }
+    .div {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .ItemDetails, .padding {
+        font-size: 24px;
+        padding-left: 0 !important;
+        text-align: center;
+    }
+}

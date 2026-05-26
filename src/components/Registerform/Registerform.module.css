@@ -1,0 +1,164 @@
+.formContainer {
+  width: 475px;
+  background-color: #FFFFFF;
+  padding: 40px 35px;
+  border-radius: 20px;
+  box-shadow: 0px 4px 20px rgba(0, 0, 0, 0.05);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.formHeader {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 8px;
+  margin-bottom: 25px;
+}
+
+.gridContainer {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  width: 100%;
+}
+
+.colFull {
+  grid-column: span 2;
+}
+
+.input {
+  width: 100%;
+  height: 44px;
+  border: 1px solid #E5E5E5;
+  border-radius: 4px;
+  padding: 0 15px;
+}
+
+
+.customUploadBox {
+  width: 100px;
+  height: 100px;
+  border: 2px dashed #E5E5E5;
+  border-radius: 8px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  background-color: #f8f8f8;
+  transition: border-color 0.3s;
+  flex-shrink: 0;
+}
+
+.customUploadBox:hover {
+  border-color: #FEAF00;
+}
+
+.Cloud {
+  font-size: 30px;
+  color: #FEAF00;
+  display: block;
+}
+
+.previewImage {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.hiddenInput {
+  display: none;
+}
+
+.formFooter {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 25px;
+}
+
+.Submit {
+  width: 100%;
+  height: 44px;
+  background-color: #FEAF00;
+  color: #FFFFFF;
+  border: none;
+  border-radius: 4px;
+  font-weight: 600;
+  cursor: pointer;
+  margin-bottom: 16px;
+}
+
+.footerText {
+  font-size: 14px;
+  color: #676767;
+  text-align: center;
+}
+
+.navigateLink {
+  color: #FEAF00;
+  text-decoration: underline;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+.login .gridContainer {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  width: 100%;
+}
+
+.add .gridContainer,
+.edit .gridContainer {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-template-areas: "name image" "price image";
+  gap: 16px;
+  width: 100%;
+}
+
+.add .customUploadBox,
+.edit .customUploadBox {
+  width: 100%;
+  height: 104px;
+}
+
+.productForm {
+  width: 70% !important;
+  margin-left: 64px !important;
+}
+
+.productForm .gridContainer {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 36px !important;
+}
+
+.productForm .fieldsSide {
+  display: flex;
+  flex-direction: column;
+  gap: 64px !important;
+}
+
+.productForm .customUploadBox {
+  width: 250px;
+  height: 250px;
+}
+
+@media (max-width: 992px) {
+  .formContainer {
+    width: 90% !important;
+  }
+
+  .gridContainer {
+    grid-template-columns: 1fr;
+  }
+
+  .colFull {
+    grid-column: span 1;
+  }
+}

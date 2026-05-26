@@ -1,0 +1,102 @@
+.dashboard-container{
+    display: flex;
+}
+.aslide {
+    width: 270px;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    align-items: center;
+    background-color: #F2EAE1;
+    padding-top: 15px;
+}
+
+.logo {
+    margin-top: 35px;
+    width: 97px;
+    height: 23px;
+    top: 35px;
+    left: 86px;
+    border-left: 4px solid #F8D442;
+    padding-left: 12px;
+}
+
+.BTNs {
+    margin-top: 30px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    cursor: pointer;
+}
+.profile{
+    width: 128px;
+    height: 128px;
+    margin-top: 50px;
+    border-radius: 50%;
+}
+.userName{
+padding-top: 20px;
+font-weight: 700;
+font-size: 17px;
+}
+.BTN {
+    width: 193px;
+    height: 41px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 16px;
+    padding: 12px, 40px;
+    font-weight: 500;
+    font-size: 14px;
+    border: none;
+    background-color: transparent;
+    border-radius: 4px;
+}
+.act{
+    background-color: #F8D442;
+}
+.LogOutBTN {
+    margin-top: 80px;
+    cursor: pointer;
+}
+.menu-btn{
+    display: none;
+}
+
+@media (max-width: 992px) {
+    .aslide {
+        position: fixed;
+        left: -270px;
+        top: 0;
+        z-index: 1000;
+        transition: 0.3s;
+    }
+
+    .aslide.open {
+        left: 0;
+    }
+    .menu-btn {
+    display: none;
+}
+
+@media (max-width: 992px) {
+    .menu-btn {
+        display: flex;
+        justify-content: center;
+        position: fixed;
+        top: 10px;
+        left: 10px;
+        z-index: 1001;
+        font-size: 24px;
+        background: #FEAF00;
+        border-radius: 10px;
+        border: none;
+        padding: 5px 10px;
+        cursor: pointer;
+    }
+}
+}
